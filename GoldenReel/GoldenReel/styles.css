@@ -1,0 +1,149 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700;900&display=swap');
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: radial-gradient(circle at top, #2a0f3f, #120a1f 70%);
+    color: white;
+}
+
+/* NAVBAR */
+
+nav {
+    background: linear-gradient(to right, #000000, #1a1a1a);
+    padding: 18px;
+    text-align: center;
+    box-shadow: 0 0 15px gold;
+}
+
+nav a {
+    color: gold;
+    text-decoration: none;
+    margin: 0 18px;
+    font-weight: 700;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ff4df0;
+    text-shadow: 0 0 8px gold;
+}
+
+/* BANNER */
+
+.banner {
+    text-align: center;
+    padding: 80px 20px;
+    background: linear-gradient(135deg, #ff00cc, #3333ff, #ff9900);
+    background-size: 400% 400%;
+    animation: fondoAnimado 8s ease infinite;
+}
+
+@keyframes fondoAnimado {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.banner h1 {
+    font-size: 60px;
+    font-weight: 900;
+    color: gold;
+    text-shadow: 0 0 15px #ffd700;
+}
+
+.banner p {
+    font-size: 22px;
+    margin-top: 10px;
+}
+
+/* TITULOS */
+
+h1, h2 {
+    text-align: center;
+    color: gold;
+    text-shadow: 0 0 10px #ffd700;
+}
+
+/* CONTENEDOR */
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 30px;
+}
+
+/* TARJETAS */
+
+.card {
+    background: linear-gradient(145deg, #1e1e2f, #292942);
+    border: 2px solid gold;
+    border-radius: 20px;
+    width: 260px;
+    margin: 20px;
+    padding: 20px;
+    text-align: center;
+    transition: all 0.4s ease;
+    box-shadow: 0 0 15px rgba(255, 215, 0, 0.2);
+}
+
+.card:hover {
+    transform: translateY(-10px) scale(1.05);
+    box-shadow: 0 0 25px gold;
+}
+
+.card h3 {
+    color: #ffcc00;
+    font-weight: 700;
+}
+
+.rating {
+    color: #ffd700;
+    font-weight: bold;
+    font-size: 18px;
+    margin: 10px 0;
+}
+
+/* BOTONES */
+
+.btn {
+    display: inline-block;
+    background: linear-gradient(to right, gold, #ffcc00);
+    color: black;
+    padding: 12px 22px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: linear-gradient(to right, #ff00cc, #ff9900);
+    color: white;
+    box-shadow: 0 0 15px gold;
+}
+
+/* FORO */
+
+.comment {
+    background: #1c1c2e;
+    border-left: 5px solid gold;
+    padding: 15px;
+    margin: 15px 40px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(255, 215, 0, 0.2);
+}
+
+/* FOOTER */
+
+footer {
+    background: black;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    border-top: 2px solid gold;
+    font-weight: bold;
+}
